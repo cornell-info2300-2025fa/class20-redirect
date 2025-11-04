@@ -44,6 +44,13 @@ if ($record_id) {
 } else {
   $record = NULL;
 }
+
+// change grade form validation
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+  $form_valid = True;
+
+  // TODO: validate form
+}
 ?>
 <!DOCTYPE html>
 <html lang="en">
